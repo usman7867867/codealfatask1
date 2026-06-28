@@ -1,0 +1,6 @@
+{
+  "name": "FITFUSION",
+  "description": "Modern premium fit tracker application featuring workouts, hydration tracking, BMI, progress graphs, bottom navigation, and a stunning dark futuristic visual style.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
